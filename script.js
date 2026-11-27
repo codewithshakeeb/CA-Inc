@@ -23,15 +23,14 @@
     });
   }
 
-  // 2. Digital Code Studio Interactive Category Tabs
-  const dcsTabs = document.querySelectorAll("[data-dcs-filter]");
-  const dcsGrid = document.getElementById("dcsCategoriesGrid");
-  const dcsCards = document.querySelectorAll("[data-dcs-category]");
+  // 2. Digital Code Studio Tabbed Service Categories (3 tabs, 8 items each in 4+4 grid)
+  const dcsTabs = document.querySelectorAll("[data-dcs-tab]");
+  const dcsPanels = document.querySelectorAll("[data-dcs-panel]");
 
-  if (dcsTabs.length && dcsGrid && dcsCards.length) {
+  if (dcsTabs.length && dcsPanels.length) {
     dcsTabs.forEach((tab) => {
       tab.addEventListener("click", () => {
-        const filter = tab.getAttribute("data-dcs-filter");
+        const target = tab.getAttribute("data-dcs-tab");
 
         dcsTabs.forEach((t) => {
           const active = t === tab;
@@ -39,12 +38,9 @@
           t.setAttribute("aria-selected", String(active));
         });
 
-        dcsGrid.classList.toggle("is-single", filter !== "all");
-
-        dcsCards.forEach((card) => {
-          const category = card.getAttribute("data-dcs-category");
-          const shouldShow = filter === "all" || category === filter;
-          card.hidden = !shouldShow;
+        dcsPanels.forEach((panel) => {
+          const matches = panel.getAttribute("data-dcs-panel") === target;
+          panel.hidden = !matches;
         });
       });
     });
@@ -138,7 +134,7 @@
           nameVal +
           ". Your corporate inquiry for " +
           divisionVal +
-          " has been recorded. Our team will respond promptly.";
+          " has been recorded. Our team will respond within one business day.";
       }
 
       inquiryForm.reset();
