@@ -11,13 +11,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Sticky Header Navigation -->
+  <!-- Sticky Header Navigation (Solid #FFFFFF) -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand-logo-link" aria-label="CA Inc. Services Home">
@@ -37,10 +37,10 @@
       <div class="header-actions">
         <button
           type="button"
-          class="btn btn--primary btn--sm"
+          class="btn--header-minimal"
           data-open-modal="CA Inc. Corporate"
         >
-          Contact Corporate Office
+          Contact Office
         </button>
         <button
           type="button"
@@ -81,82 +81,62 @@
   <main id="top">
     <!-- A. TOP BRAND / HERO SECTION -->
     <section class="hero" aria-labelledby="hero-headline">
-      <div class="container hero-main">
-        <div class="hero-layout">
-          <div class="hero-left">
-            <p class="eyebrow">CORPORATE GROUP</p>
-            <h1 class="hero-headline" id="hero-headline">
-              A Group Built Around Business. Innovation. Opportunity.
-            </h1>
-            <p class="hero-subheadline">
-              A diversified international business group connecting entrepreneurs, researchers and organizations with specialized professional services.
-            </p>
-            <h2 class="hero-secondary-heading">
-              A Diversified Business Group. Built for a Global Economy.
-            </h2>
-            <p class="hero-pullquote">
-              One Group. Multiple Specializations. A Global Perspective.
-            </p>
+      <div class="container hero-layout">
+        <div class="hero-left">
+          <p class="eyebrow">CORPORATE GROUP</p>
+          <h1 class="hero-headline" id="hero-headline">
+            A Group Built Around Business, <em>Innovation</em> &amp; Opportunity.
+          </h1>
+          <p class="hero-subheadline">
+            A diversified international business group connecting entrepreneurs, researchers and organizations with specialized professional services.
+          </p>
 
-            <div class="hero-ctas">
-              <a href="#our-companies" class="btn btn--primary">Explore Our Companies</a>
-              <button
-                type="button"
-                class="btn btn--secondary"
-                data-open-modal="CA Inc. Corporate"
-              >
-                Contact Corporate Office
-              </button>
-            </div>
+          <div class="hero-ctas">
+            <a href="#our-companies" class="btn btn--primary">Explore Our Companies</a>
+            <button
+              type="button"
+              class="btn btn--secondary"
+              data-open-modal="CA Inc. Corporate"
+            >
+              Contact Corporate Office
+            </button>
           </div>
-
-          <!-- Four Specialized Divisions Panel -->
-          <aside class="divisions-panel reveal" aria-label="Four specialized divisions">
-            <p class="divisions-panel-label">Four specialized divisions</p>
-            <div class="divisions-grid">
-              <a href="#division-authors-publication" class="division-mini-card">
-                <div>
-                  <h3>Authors Publication</h3>
-                  <p>Research &amp; Publishing</p>
-                </div>
-                <span class="division-mini-arrow" aria-hidden="true">&#8594;</span>
-              </a>
-              <a href="#division-ashtrics" class="division-mini-card">
-                <div>
-                  <h3>Ashtrics</h3>
-                  <p>Global Business Services</p>
-                </div>
-                <span class="division-mini-arrow" aria-hidden="true">&#8594;</span>
-              </a>
-              <a href="#division-digital-code-studio" class="division-mini-card">
-                <div>
-                  <h3>Digital Code Studio</h3>
-                  <p>Technology &amp; Creative</p>
-                </div>
-                <span class="division-mini-arrow" aria-hidden="true">&#8594;</span>
-              </a>
-              <a href="#who-we-are" class="division-mini-card">
-                <div>
-                  <h3>CA Inc.</h3>
-                  <p>Corporate Management</p>
-                </div>
-                <span class="division-mini-arrow" aria-hidden="true">&#8594;</span>
-              </a>
-            </div>
-          </aside>
         </div>
-      </div>
 
-      <!-- Structured Editorial Intro Band -->
-      <div class="hero-intro-band">
-        <div class="container hero-intro-grid">
-          <p>
-            CA Inc. is an international business group bringing together specialized companies across business formation, corporate services, academic publishing, technology, creative development and digital solutions.
-          </p>
-          <p>
-            Through our portfolio of dedicated brands, we provide individuals, entrepreneurs, researchers and organizations with access to the expertise, infrastructure and professional resources they need to establish, operate and grow.
-          </p>
-        </div>
+        <!-- Four Specialized Divisions Panel -->
+        <aside class="divisions-panel reveal" aria-label="Four specialized divisions">
+          <p class="divisions-panel-label">Four specialized divisions</p>
+          <div class="divisions-grid">
+            <a href="#division-authors-publication" class="division-mini-card">
+              <div>
+                <h3>Authors Publication</h3>
+                <p>Research &amp; Publishing</p>
+              </div>
+              <span class="division-mini-arrow" aria-hidden="true">&#8594;</span>
+            </a>
+            <a href="#division-ashtrics" class="division-mini-card">
+              <div>
+                <h3>Ashtrics</h3>
+                <p>Global Business Services</p>
+              </div>
+              <span class="division-mini-arrow" aria-hidden="true">&#8594;</span>
+            </a>
+            <a href="#division-digital-code-studio" class="division-mini-card">
+              <div>
+                <h3>Digital Code Studio</h3>
+                <p>Technology &amp; Creative</p>
+              </div>
+              <span class="division-mini-arrow" aria-hidden="true">&#8594;</span>
+            </a>
+            <a href="#who-we-are" class="division-mini-card">
+              <div>
+                <h3>CA Inc.</h3>
+                <p>Corporate Management</p>
+              </div>
+              <span class="division-mini-arrow" aria-hidden="true">&#8594;</span>
+            </a>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -164,14 +144,35 @@
     <section class="section section--stone" id="who-we-are" aria-labelledby="who-heading">
       <div class="container who-grid">
         <div class="who-left reveal">
-          <p class="eyebrow">INTRODUCTION — WHO WE ARE</p>
+          <p class="eyebrow">INTRODUCTION · WHO WE ARE</p>
           <h2 class="section-heading" id="who-heading">
-            Bringing Specialized Businesses Together Under One Corporate Group.
+            Bringing Specialized Businesses Together Under <em>One</em> Corporate Group.
           </h2>
-          <div class="who-rule" aria-hidden="true"></div>
+
+          <div class="who-photo-frame">
+            <img
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+              alt="Modern glass architectural facade representing international corporate operations"
+              loading="lazy"
+            />
+          </div>
+
+          <blockquote class="who-pullquote">
+            “One Group. Multiple Specializations. A Global Perspective.”
+          </blockquote>
         </div>
 
         <div class="who-right who-prose reveal">
+          <h3 class="who-subhead">A Diversified Business Group. Built for a Global Economy.</h3>
+          <p>
+            CA Inc. is an international business group bringing together specialized companies across business formation, corporate services, academic publishing, technology, creative development and digital solutions.
+          </p>
+          <p>
+            Through our portfolio of dedicated brands, we provide individuals, entrepreneurs, researchers and organizations with access to the expertise, infrastructure and professional resources they need to establish, operate and grow.
+          </p>
+
+          <div class="who-prose-divider" aria-hidden="true"></div>
+
           <p>
             At CA Inc., we believe that meaningful business growth requires more than a single service. It requires expertise, infrastructure, technology and the right professional support.
           </p>
@@ -194,25 +195,11 @@
         <div class="reveal">
           <p class="eyebrow">OUR BUSINESS PORTFOLIO</p>
           <h2 class="section-heading" id="portfolio-heading">
-            Independent Expertise. Shared Corporate Vision.
+            Independent Expertise. <em>Shared</em> Corporate Vision.
           </h2>
           <p class="section-intro">
             Our portfolio consists of specialized businesses serving different professional and commercial needs.
           </p>
-        </div>
-
-        <div class="portfolio-parent-bar reveal">
-          <p>
-            <strong>CA Inc.</strong> serves as the parent Corporate Management group overseeing strategic direction, governance, and cross-border standards across our three operating companies below.
-          </p>
-          <button
-            type="button"
-            class="division-meta-link"
-            style="background:none; border-top:none; border-left:none; border-right:none; padding:0;"
-            data-open-modal="CA Inc. Corporate"
-          >
-            Contact Corporate Office &#8594;
-          </button>
         </div>
 
         <div class="portfolio-stack">
@@ -230,9 +217,9 @@
                 href="https://www.authorspublication.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="division-meta-link"
+                class="division-meta-pill"
               >
-                www.authorspublication.com
+                authorspublication.com &#8599;
               </a>
             </div>
 
@@ -282,7 +269,7 @@
                   <h3 class="division-subtitle">Global Incorporation &amp; Business Infrastructure</h3>
                 </div>
               </div>
-              <span class="division-meta-label">Global Business Services</span>
+              <span class="division-meta-pill">Global Incorporation &amp; Banking</span>
             </div>
 
             <div class="division-description">
@@ -295,7 +282,7 @@
             </div>
 
             <p class="services-block-title">Core Services</p>
-            <ul class="editorial-checklist">
+            <ul class="editorial-checklist editorial-checklist--compact">
               <li>US LLC and Corporation Formation</li>
               <li>UK LTD Company Registration</li>
               <li>Canadian Company Incorporation</li>
@@ -311,8 +298,8 @@
               <li>Business Documentation and Registration Support</li>
             </ul>
 
-            <div class="infra-grid">
-              <div class="infra-box">
+            <div class="ashtrics-infra-strip">
+              <div class="ashtrics-infra-col">
                 <h4>Financial &amp; Payment Infrastructure</h4>
                 <p>
                   We assist eligible businesses with applications, onboarding and integration for financial and payment platforms, including:
@@ -327,7 +314,7 @@
                 </ul>
               </div>
 
-              <div class="infra-box">
+              <div class="ashtrics-infra-col">
                 <h4>Business Banking Assistance</h4>
                 <p>
                   Guidance and application support for eligible business banking solutions, including traditional and digital financial institutions in the United States, United Kingdom, Canada and other supported jurisdictions.
@@ -361,9 +348,9 @@
                 href="https://www.digitalcodestudio.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="division-meta-link"
+                class="division-meta-pill"
               >
-                www.digitalcodestudio.com
+                digitalcodestudio.com &#8599;
               </a>
             </div>
 
@@ -469,42 +456,46 @@
       </div>
     </section>
 
-    <!-- D. OUR APPROACH -->
+    <!-- D. OUR APPROACH (Horizontal Editorial Ledger) -->
     <section class="section section--bordered" id="our-approach" aria-labelledby="approach-heading">
       <div class="container">
         <div class="reveal">
           <p class="eyebrow">OUR APPROACH</p>
           <h2 class="section-heading" id="approach-heading">
-            Specialized Companies. One Shared Standard.
+            Specialized Companies. <em>One</em> Shared Standard.
           </h2>
           <p class="section-intro">
             Our group operates through specialized business divisions, each with its own expertise, teams and service delivery structure.
           </p>
         </div>
 
-        <div class="pillars-grid">
-          <article class="pillar-item reveal">
+        <div class="approach-ledger reveal">
+          <article class="approach-col">
+            <span class="approach-num">01</span>
             <h3>Specialization</h3>
             <p>
               Every brand focuses on its respective industry, allowing it to develop dedicated expertise and tailored solutions.
             </p>
           </article>
 
-          <article class="pillar-item reveal">
+          <article class="approach-col">
+            <span class="approach-num">02</span>
             <h3>Professional Standards</h3>
             <p>
               We emphasize accountability, transparent communication, structured processes and professional service delivery throughout our portfolio.
             </p>
           </article>
 
-          <article class="pillar-item reveal">
+          <article class="approach-col">
+            <span class="approach-num">03</span>
             <h3>International Perspective</h3>
             <p>
               Our businesses serve clients and organizations across multiple international markets, with an understanding of different commercial environments and professional requirements.
             </p>
           </article>
 
-          <article class="pillar-item reveal">
+          <article class="approach-col">
+            <span class="approach-num">04</span>
             <h3>Long-Term Relationships</h3>
             <p>
               We believe in building lasting relationships through dependable support, consistent communication and a commitment to client objectives.
@@ -515,12 +506,12 @@
     </section>
 
     <!-- E. OUR GLOBAL REACH -->
-    <section class="section section--stone global-section" id="global-reach" aria-labelledby="global-heading">
+    <section class="section section--stone" id="global-reach" aria-labelledby="global-heading">
       <div class="container global-layout">
         <div class="global-copy reveal">
           <p class="eyebrow">OUR GLOBAL REACH</p>
           <h2 class="section-heading" id="global-heading">
-            Connecting Businesses and Professionals Across Borders.
+            Connecting Businesses and Professionals <em>Across</em> Borders.
           </h2>
           <p>
             The companies within CA Inc. serve an international clientele across North America, Europe, the Middle East and other global markets.
@@ -533,26 +524,30 @@
           </p>
         </div>
 
-        <!-- Architectural Regional Presence Matrix -->
-        <aside class="presence-matrix reveal" aria-label="Regional Presence Matrix">
-          <div class="presence-matrix-header">
-            <span class="eyebrow" style="margin:0;">REGIONAL PRESENCE MATRIX</span>
-            <span class="division-meta-label">Cross-Border Coverage</span>
+        <!-- Global Footprint Architectural Panel -->
+        <aside class="footprint-panel reveal" aria-label="Global Footprint">
+          <div class="footprint-header">
+            <span class="eyebrow" style="margin:0;">GLOBAL FOOTPRINT</span>
+            <span class="division-meta-pill">Key Markets</span>
           </div>
-          <div class="presence-matrix-grid">
-            <div class="presence-region">
+          <div class="footprint-grid">
+            <div class="footprint-region">
+              <span class="footprint-code">NA</span>
               <h3>North America</h3>
               <p>United States &amp; Canada incorporation, corporate banking coordination, and digital growth services.</p>
             </div>
-            <div class="presence-region">
+            <div class="footprint-region">
+              <span class="footprint-code">EU</span>
               <h3>Europe</h3>
               <p>United Kingdom entity formation, cross-border commercial support, and academic publishing solutions.</p>
             </div>
-            <div class="presence-region">
+            <div class="footprint-region">
+              <span class="footprint-code">ME</span>
               <h3>Middle East</h3>
               <p>UAE and Dubai company formation, international founder infrastructure, and brand expansion.</p>
             </div>
-            <div class="presence-region">
+            <div class="footprint-region">
+              <span class="footprint-code">GL</span>
               <h3>Global Markets</h3>
               <p>Multi-jurisdictional corporate services, research dissemination, and digital platforms worldwide.</p>
             </div>
@@ -561,53 +556,53 @@
       </div>
     </section>
 
-    <!-- F. WHY CA INC. -->
+    <!-- F. WHY CA INC. (Swiss-Style Borderless Hairline Grid) -->
     <section class="section" id="why-ca-inc" aria-labelledby="why-heading">
       <div class="container">
         <div class="reveal">
           <p class="eyebrow">WHY CA INC.</p>
           <h2 class="section-heading" id="why-heading">
-            A Corporate Group Designed Around Specialized Expertise.
+            A Corporate Group Designed Around <em>Specialized</em> Expertise.
           </h2>
         </div>
 
-        <div class="capabilities-matrix reveal">
-          <article class="capability-cell">
+        <div class="swiss-grid reveal">
+          <article class="swiss-cell">
             <h3>Diversified Business Portfolio</h3>
             <p>
               Multiple specialized companies operating across distinct industries.
             </p>
           </article>
 
-          <article class="capability-cell">
+          <article class="swiss-cell">
             <h3>Dedicated Service Divisions</h3>
             <p>
               Each brand maintains its own industry focus and professional capabilities.
             </p>
           </article>
 
-          <article class="capability-cell">
+          <article class="swiss-cell">
             <h3>International Orientation</h3>
             <p>
               Services designed for individuals, businesses and organizations operating across borders.
             </p>
           </article>
 
-          <article class="capability-cell">
+          <article class="swiss-cell">
             <h3>Integrated Capabilities</h3>
             <p>
               Access to a wider range of professional services through one corporate group.
             </p>
           </article>
 
-          <article class="capability-cell">
+          <article class="swiss-cell">
             <h3>Quality and Accountability</h3>
             <p>
               A commitment to professional standards, communication and responsible service delivery.
             </p>
           </article>
 
-          <article class="capability-cell">
+          <article class="swiss-cell">
             <h3>Long-Term Vision</h3>
             <p>
               Building sustainable businesses with a focus on innovation, operational development and international opportunities.
@@ -617,13 +612,20 @@
       </div>
     </section>
 
-    <!-- G. CORPORATE CLOSING CTA -->
+    <!-- G. CONNECT WITH CA INC. -->
     <section class="closing-cta" aria-labelledby="closing-cta-heading">
+      <img
+        src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1800&q=80"
+        alt=""
+        class="closing-cta-bg"
+        aria-hidden="true"
+        loading="lazy"
+      />
       <div class="container">
         <div class="closing-cta-inner reveal">
-          <p class="eyebrow eyebrow--light">CORPORATE CLOSING CTA</p>
+          <p class="eyebrow eyebrow--light">CONNECT WITH CA INC.</p>
           <h2 id="closing-cta-heading">
-            Discover What Our Companies Can Do for You.
+            Discover What Our Companies Can Do <em>for You</em>.
           </h2>
           <p>
             Whether you are establishing a business internationally, developing your digital presence or pursuing academic and publishing objectives, our specialized companies are positioned to help you move forward.
@@ -673,15 +675,15 @@
           <ul class="footer-links">
             <li>
               <a href="https://www.authorspublication.com" target="_blank" rel="noopener noreferrer">
-                www.authorspublication.com &#8599;
+                Authors Publication &#8599;
               </a>
             </li>
             <li>
-              <a href="#division-ashtrics">Ashtrics — Global Business Services</a>
+              <a href="#division-ashtrics">Ashtrics</a>
             </li>
             <li>
               <a href="https://www.digitalcodestudio.com" target="_blank" rel="noopener noreferrer">
-                www.digitalcodestudio.com &#8599;
+                Digital Code Studio &#8599;
               </a>
             </li>
           </ul>
@@ -704,7 +706,10 @@
 
       <div class="footer-bottom">
         <p style="margin: 0;">&copy; 2026 CA Inc. Services. All rights reserved.</p>
-        <p style="margin: 0;">CA Inc. Corporate Group</p>
+        <div class="footer-legal-links">
+          <button type="button" data-open-legal="privacy">Privacy Policy</button>
+          <button type="button" data-open-legal="terms">Terms of Use</button>
+        </div>
       </div>
     </div>
   </footer>
@@ -794,6 +799,34 @@
           </button>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- Legal Information Modal (Privacy Policy / Terms of Use) -->
+  <div
+    class="modal-backdrop"
+    id="legalModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="legalModalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">CORPORATE GOVERNANCE</p>
+          <h3 id="legalModalTitle">Privacy Policy</h3>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          id="legalCloseBtn"
+          aria-label="Close legal information modal"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="modal-body legal-copy" id="legalModalBody"></div>
     </div>
   </div>
 

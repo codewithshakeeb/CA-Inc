@@ -23,7 +23,7 @@
     });
   }
 
-  // 2. Digital Code Studio Tabbed Service Categories (3 tabs, 8 items each in 4+4 grid)
+  // 2. Digital Code Studio Tabbed Service Categories
   const dcsTabs = document.querySelectorAll("[data-dcs-tab]");
   const dcsPanels = document.querySelectorAll("[data-dcs-panel]");
 
@@ -115,12 +115,6 @@
     });
   }
 
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modal && modal.classList.contains("is-open")) {
-      closeModal();
-    }
-  });
-
   if (inquiryForm) {
     inquiryForm.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -143,7 +137,64 @@
     });
   }
 
-  // 4. Subtle Scroll Reveal
+  // 4. Legal Info Modal (Privacy Policy & Terms of Use)
+  const legalModal = document.getElementById("legalModal");
+  const legalCloseBtn = document.getElementById("legalCloseBtn");
+  const legalModalTitle = document.getElementById("legalModalTitle");
+  const legalModalBody = document.getElementById("legalModalBody");
+
+  const legalContent = {
+    privacy: {
+      title: "Privacy Policy",
+      html: "<p>CA Inc. Services respects the privacy of all corporate visitors, clients, and partners. Information submitted through our corporate inquiry form is used solely to route your request to the appropriate operating division and respond to your business requirements.</p><p>We do not sell or distribute client contact information to third parties.</p>"
+    },
+    terms: {
+      title: "Terms of Use",
+      html: "<p>This website provides an institutional overview of CA Inc. Services and its portfolio of specialized operating divisions: Authors Publication, Ashtrics, and Digital Code Studio.</p><p>All services are subject to formal engagement terms, jurisdiction-specific eligibility requirements, and applicable regulatory standards.</p>"
+    }
+  };
+
+  function openLegalModal(key) {
+    if (!legalModal || !legalContent[key]) return;
+    lastFocusedElement = document.activeElement;
+    if (legalModalTitle) legalModalTitle.textContent = legalContent[key].title;
+    if (legalModalBody) legalModalBody.innerHTML = legalContent[key].html;
+    legalModal.classList.add("is-open");
+    legalModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLegalModal() {
+    if (!legalModal) return;
+    legalModal.classList.remove("is-open");
+    legalModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
+      lastFocusedElement.focus();
+    }
+  }
+
+  document.querySelectorAll("[data-open-legal]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      openLegalModal(btn.getAttribute("data-open-legal"));
+    });
+  });
+
+  if (legalCloseBtn) legalCloseBtn.addEventListener("click", closeLegalModal);
+  if (legalModal) {
+    legalModal.addEventListener("click", (e) => {
+      if (e.target === legalModal) closeLegalModal();
+    });
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (modal && modal.classList.contains("is-open")) closeModal();
+      if (legalModal && legalModal.classList.contains("is-open")) closeLegalModal();
+    }
+  });
+
+  // 5. Subtle Scroll Reveal
   const revealNodes = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && revealNodes.length) {
     const observer = new IntersectionObserver(
